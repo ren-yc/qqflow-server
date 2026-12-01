@@ -23,7 +23,7 @@ tokio = { optional = true, version = "1", features = ["rt-multi-thread", "macros
 tokio-stream = { optional = true, version = "0.1", features = ["sync"] }
 futures-util = { version = "0.3", optional = true }
 libsqlite3-sys = { version = "0.37", features = ["bundled-sqlcipher-vendored-openssl"] }
-notify = { version = "8.2", optional = true }
+notify = { version = "9.0", optional = true }
 notify-debouncer-mini = { version = "0.7", optional = true }
 tokio-util = { optional = true, version = "0.7", features = ["io"] }
 tower-http = { optional = true, version = "0.7", features = ["trace"] }
